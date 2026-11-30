@@ -2,12 +2,15 @@
 
 **Unity / Unreal Engineer** based in Madrid, Spain. I build engine plugins and the native code underneath them, in **C++** and **C#**.
 
-At [HISPlayer](https://hisplayer.com/) I work on a commercial video-streaming SDK for **Unreal Engine** and **Unity** that runs on
-Windows, macOS, iOS, Android, WebGL and Meta Quest. I'm the main developer of the Unreal plugin, and I work across the whole
-stack: per-platform native layers, the public engine API, XR video, build pipelines and the sample projects we ship to clients.
+From 2024 to 2026 I worked at [HISPlayer](https://hisplayer.com/) on a commercial video-streaming SDK for **Unreal Engine** and
+**Unity** that runs on Windows, macOS, iOS, Android, WebGL and Meta Quest. I was the main developer of the Unreal plugin, and I
+worked across the whole stack: per-platform native layers, the public engine API, XR video, build pipelines and the sample
+projects shipped to clients.
 
 I studied Video Game Development at Universidad Complutense de Madrid, so I'm comfortable as a generalist: engine architecture,
 gameplay, tools, graphics and whatever else the team needs.
+
+📫 **Open to new roles, especially in game development** — remote, or hybrid in Madrid. Available immediately.
 
 ## What I work with
 
@@ -19,7 +22,7 @@ gameplay, tools, graphics and whatever else the team needs.
 | **Platforms** | Windows / UWP · Android (Gradle, NDK / JNI) · iOS and macOS (Xcode) · Web |
 | **Tools** | Git · Jira · Visual Studio · Android Studio · Xcode · Blender · Photoshop · Claude Code |
 
-## Professional work (closed source)
+## Professional work at HISPlayer (closed source)
 
 - **Immersive video for Meta Quest:** stereoscopic and 360° playback, multi-stream sync, 8K video textures and ambisonic
   audio with head tracking, in Unreal (OpenXR / Vulkan) and Unity.
